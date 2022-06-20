@@ -16,8 +16,8 @@
 
 ### Simple Factory
 
-* [Base case](https://github.com/kanmaytacker/design-patterns/tree/june-factory-v0)
-* [Refactored with Simple Factory](https://github.com/kanmaytacker/design-patterns/tree/june-factory-v1)
+* [Base case](https://github.com/kanmaytacker/design-patterns/blob/june-factory-v0/src/main/java/com/scaler/lld/design/creational/tax/TaxCalculator.java)
+* [Refactored with Simple Factory](https://github.com/kanmaytacker/design-patterns/blob/june-factory-v1/src/main/java/com/scaler/lld/design/creational/tax/TaxCalculator.java)
 
 ### Abstract Factory and Factory methods
 *
