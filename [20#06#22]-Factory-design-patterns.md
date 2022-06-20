@@ -20,7 +20,15 @@
 * [Refactored with Simple Factory](https://github.com/kanmaytacker/design-patterns/blob/june-factory-v1/src/main/java/com/scaler/lld/design/creational/tax/TaxCalculator.java)
 
 ### Abstract Factory and Factory methods
-*
-*
+* [Factory Method](https://github.com/kanmaytacker/design-patterns/blob/june-factory-v2/src/main/java/com/scaler/lld/design/creational/theme/Theme.java#L8)
+* [Abstract Factory](https://github.com/kanmaytacker/design-patterns/blob/june-factory-v2/src/main/java/com/scaler/lld/design/creational/theme/ThemeComponentFactory.java)
+
+## Assignment
+
+Modify theme package to allow client to dynamically create themes instead of [hardcoding](https://github.com/kanmaytacker/design-patterns/blob/june-factory-v2/src/main/java/com/scaler/lld/design/creational/theme/Client.java#L8) it.
+
+Currently, only primary theme is being used but the client should be able to switch to dark theme based on input. You can assume the input is a constant in the client file.
+
+Effort - `~30 minutes`
 
 
